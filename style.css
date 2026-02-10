@@ -1,0 +1,234 @@
+*{
+}
+body {
+    width: 100%;
+    height: auto;
+   text-align: center; 
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   background-color:  none;
+}
+p {
+    font-size: 10px;
+    text-align: left;
+}
+.bh {
+   font-size: 2rem;
+   padding: 8px;
+}
+.build {
+    padding: 10px;
+    width: 80%;
+    margin: 0 auto;
+    font-size: 0.8rem;
+}
+.bn {
+    background-color:  hsla(316, 82%, 63%, 0.93);
+    white: 120px;
+    color: white;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    
+}
+
+.p {
+    font-width: none;
+    font-size: 0.88rem;
+    width: 65%; 
+     margin: 0 auto;
+     padding-bottom: 8px; 
+     
+}
+.rb {
+    background-color:  hsla(316, 82%, 63%, 0.93);
+    white: 120px;
+    color: white;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+}
+.rr {
+    font-size: 24px;
+    font-weight: bold;
+}
+.rs {
+  margin: 0 auto;
+  width: 70%;
+  padding: 100px 0;
+}
+.nav {
+     margin: 0 auto;
+    padding: 10px;
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+.nb {
+    width: 6rem;
+    font-size: 60%;
+    height: 20px;
+    color: pink;
+    border-width:1px;
+    border-color: pink;
+    border-radius: 30px;
+   overflow: none;
+   background-color: white;
+}
+.logo {
+    width:8em;
+}
+
+.im {
+    width: 80%;
+    height: auto;
+    
+}
+.cf {
+    width: 30%;
+     margin: 0 auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.ms {
+    width: 30%; 
+     margin: 0 auto;
+    text-align: center;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.ifg {
+     margin: 0 auto;
+    width: 30%;
+}
+.fx {
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    gap: 0px;
+     margin: 0 auto;
+}
+.ims {
+    width: 40%;
+}
+.h2{
+    font-size: 3rem;
+}
+h2 {
+    font-size: 15px;
+}
+
+.s1 {
+     justify-content: center;
+  margin: 0 auto;
+   width: 90%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+   padding: 60px 0;
+   background-image: url('images/bg-section-top-desktop-1.svg'), url('images/section-2.svg') ;
+   background-size: 100% 35%, 100% 65%;
+   background-repeat: no-repeat;
+   background-position: top, bottom;
+}
+.s2 {
+ justify-content: center;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  text-align: center;
+   padding: 60px 0;
+    width: 90%;
+}
+.s3 {
+ justify-content: center;
+  margin: 0 auto;
+  display: flex;
+   width: 90%;
+  align-items: center;
+  text-align: center;
+   padding: 60px 0;
+   background-image: url('images/bg-section-top-desktop-1.svg'), url('images/section-2.svg') ;
+   background-size: 100% 35%, 100% 65%;
+   background-repeat: no-repeat;
+   background-position: top, bottom;
+}
+footer {
+     justify-content: space-between;
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  text-align: center;
+  color: white;
+    padding: 50px 0;
+    background-color:  hsla(193, 79%, 9%, 0.99); 
+    background-image: url('images/bg-footer-top-desktop.svg');
+   background-size: 100% 40%, 100% 80%;
+   background-repeat: no-repeat;
+    background-position: top-cover, right; }
+    .sd {
+        width: 30%;
+        padding: 40px; 
+
+    }
+    .s {
+        background-color:  hsla(316, 82%, 63%, 0.93);
+    white: 50%;
+    height: 30px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    }
+    form {
+        width: 100%;
+        display: flex;
+        justify-content: left;
+        gap: 20px;
+    }
+    .sd p{
+        width: 50%;
+    }
+    .sd h2{
+        width: 50%;
+        text-align: left;
+    }
+ .s3 p {
+     font-size: 0.9rem;
+  width: 50%;
+  text-align: center;
+ }
+ .s2 p {
+     font-size: 0.9rem;
+  width: 70%;
+  text-align: center;
+ }
+ .s1 h2 {
+     font-size: 1.4rem;
+  width: 70%;
+  text-align: center;
+ }
+  .s3 h2 {
+     font-size: 1.4rem;
+  width: 50%;
+  text-align: center;
+ }
+ .s2 h2 {
+     font-size: 1.4rem;
+  width: 70%;
+  text-align: center;
+ }
+ .s1 h2 {
+     font-size: 1.4rem;
+  width: 70%;
+  text-align: center;
+ }
+@media (max-width: 800px){
+    
+}
